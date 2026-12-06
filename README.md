@@ -1,5 +1,7 @@
 # company-data-platform
 
+[![CI](https://github.com/huss-huss/company-data-platform/actions/workflows/ci.yml/badge.svg)](https://github.com/huss-huss/company-data-platform/actions/workflows/ci.yml)
+
 Takes company records from three providers that disagree with each other (a business
 registry, a company API and a scraped business directory) and turns them into **one trusted,
 deduplicated record per company**. Each record keeps field-level provenance and an audit trail
